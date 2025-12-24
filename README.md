@@ -1,2 +1,4 @@
-# To-Do-List
-The To-Do List project is a simple application used to manage daily tasks. It allows users to add tasks, view them, mark tasks as completed, and delete tasks when they are finished. This helps users stay organized and manage their time effectively. The project is easy to use and demonstrates basic programming concepts.
+# Todo-List-App
+Build a Todo List App in HTML CSS JavaScript | EASY BEGINNER TUTORIAL
+
+This is the perfect project for beginner web developers who are looking to expand their knowledge of HTML CSS and JavaScript. This beginner JavaScript tutorial will teach you how to use local browser storage to create a fully functional todo list app!
